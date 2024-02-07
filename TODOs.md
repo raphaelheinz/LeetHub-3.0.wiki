@@ -1,2 +1,0 @@
-- Firefox plugin (#15)
-- Shortcut behavior when using premium account (#16)
